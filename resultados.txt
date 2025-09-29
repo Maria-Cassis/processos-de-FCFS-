@@ -1,0 +1,12 @@
+FCFS (First-Come, First-Served)
+-------
+Ordem de Execução: P1 → P2 → P3 → P4 → P5
+Processo|  Espera           | Retorno
+P1      |   0               |5
+P2      |   3               |6
+P3      |   4               |12
+P4      |   11               |17
+P5      |   11               |19
+Tempo Médio de Espera: 5.80
+Tempo Médio de Retorno: 11.80
+-------
